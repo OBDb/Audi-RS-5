@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    RS5_PQ35_OIL_LVL_CRIT: 12.728
+    RS5_EOT_ECM: 45.1
   response: 7E8056211BD0C6E
 - expected_values:
-    RS5_PQ35_OIL_LVL_CRIT: 13.196
+    RS5_EOT_ECM: 56.8
   response: 7E8056211BD0CE3
 - expected_values:
-    RS5_PQ35_OIL_LVL_CRIT: 14.48
+    RS5_EOT_ECM: 88.9
   response: 7E8056211BD0E24
